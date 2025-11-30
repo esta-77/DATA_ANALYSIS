@@ -1,0 +1,16 @@
+user_id,username,email,full_name,role,department,hire_date,is_active,created_at
+1,jsmith,john.smith@proman.com,John Smith,Project Manager,IT,2020-01-15,TRUE,2020-01-15 09:00:00
+2,mjohnson,mary.johnson@proman.com,Mary Johnson,Senior Developer,Engineering,2019-03-22,TRUE,2019-03-22 09:00:00
+3,bwilliams,bob.williams@proman.com,Bob Williams,Developer,Engineering,2021-06-10,TRUE,2021-06-10 09:00:00
+4,sjones,sarah.jones@proman.com,Sarah Jones,QA Engineer,Quality Assurance,2020-09-05,TRUE,2020-09-05 09:00:00
+5,mbrown,michael.brown@proman.com,Michael Brown,Project Manager,IT,2018-11-20,TRUE,2018-11-20 09:00:00
+6,ldavis,lisa.davis@proman.com,Lisa Davis,Business Analyst,Business Operations,2021-02-14,TRUE,2021-02-14 09:00:00
+7,rmiller,robert.miller@proman.com,Robert Miller,Developer,Engineering,2022-04-01,TRUE,2022-04-01 09:00:00
+8,awilson,amanda.wilson@proman.com,Amanda Wilson,UX Designer,Design,2020-07-18,TRUE,2020-07-18 09:00:00
+9,dmoore,david.moore@proman.com,David Moore,DevOps Engineer,Engineering,2019-12-03,TRUE,2019-12-03 09:00:00
+10,etaylor,emily.taylor@proman.com,Emily Taylor,QA Engineer,Quality Assurance,2021-08-25,TRUE,2021-08-25 09:00:00
+11,janderson,james.anderson@proman.com,James Anderson,Developer,Engineering,2020-05-12,TRUE,2020-05-12 09:00:00
+12,pthomas,patricia.thomas@proman.com,Patricia Thomas,Business Analyst,Business Operations,2019-09-30,TRUE,2019-09-30 09:00:00
+13,rwhite,richard.white@proman.com,Richard White,Senior Developer,Engineering,2018-07-15,TRUE,2018-07-15 09:00:00
+14,mharris,michelle.harris@proman.com,Michelle Harris,Project Manager,IT,2021-01-20,TRUE,2021-01-20 09:00:00
+15,cmartin,charles.martin@proman.com,Charles Martin,QA Engineer,Quality Assurance,2020-11-08,TRUE,2020-11-08 09:00:00
